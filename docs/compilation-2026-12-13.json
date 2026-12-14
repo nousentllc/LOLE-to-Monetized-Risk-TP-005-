@@ -1,0 +1,31 @@
+{
+  "kind": "compiled_unchanged_public_source",
+  "source_path": "LOLE to Monetized Risk.tex",
+  "source_commit": "f9434df50d6cb15c6aa973377b252d684184e46c",
+  "source_git_blob_sha1": "8bc023cfeb8afad1528310c9293dc33499ebf287",
+  "compiler": "pdfTeX 3.141592653-2.6-1.40.26, TeX Live 2025/dev/Debian",
+  "source_modified": false,
+  "pages": 27,
+  "first_last_page_rendered": true,
+  "extracted_text_characters": 105326,
+  "scope": "Compilation and byte preservation only; no scientific, citation, or journal-readiness validation.",
+  "bytes": 635905,
+  "sha256": "6d56a0c6d9576ebe8d8a05e37d9070bd80b58371897fac5d1c7524be22f4a72e",
+  "git_blob_sha1": "f215683837e1be6b6fb72efeafe0242a5000d126",
+  "command": [
+    "latexmk",
+    "-g",
+    "-norc",
+    "-pdf",
+    "-interaction=nonstopmode",
+    "-halt-on-error",
+    "-file-line-error",
+    "-outdir=/tmp/reconcile-energy/public/LOLE-to-Monetized-Risk-TP-005-/build-9942a76d",
+    "-e",
+    "$pdflatex = 'pdflatex -no-shell-escape %O %S';",
+    "LOLE to Monetized Risk.tex"
+  ],
+  "exit_code": 0,
+  "undefined_reference_warning": false,
+  "environment_note": "Used existing installed TeX files with a task-local complete font map; no source edits."
+}

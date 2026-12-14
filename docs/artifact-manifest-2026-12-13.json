@@ -1,0 +1,43 @@
+{
+  "schema": "nous.energy.artifact-catalog.v1",
+  "as_of": "2026-12-13 America/Detroit",
+  "repository": "nousentllc/LOLE-to-Monetized-Risk-TP-005-",
+  "default_branch_commit_before_reconciliation": "f9434df50d6cb15c6aa973377b252d684184e46c",
+  "scope": "PDF, TeX, DOC/DOCX and bibliography inventory; explicitly named branch variants. Not a whole-repository mirror or proof replay.",
+  "main_artifacts": [
+    {
+      "path": "LOLE to Monetized Risk.tex",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8bc023cfeb8afad1528310c9293dc33499ebf287",
+      "size": 111640,
+      "url": "https://api.github.com/repos/nousentllc/LOLE-to-Monetized-Risk-TP-005-/git/blobs/8bc023cfeb8afad1528310c9293dc33499ebf287",
+      "ref": "f9434df50d6cb15c6aa973377b252d684184e46c",
+      "branch": "main"
+    }
+  ],
+  "additional_unique_branch_artifacts": [],
+  "new_preserved_artifacts": [
+    {
+      "path": "LOLE to Monetized Risk.pdf",
+      "local_path": "/tmp/reconcile-energy/changes/LOLE-to-Monetized-Risk-TP-005-/LOLE to Monetized Risk.pdf",
+      "bytes": 635905,
+      "sha256": "6d56a0c6d9576ebe8d8a05e37d9070bd80b58371897fac5d1c7524be22f4a72e",
+      "git_blob_sha1": "f215683837e1be6b6fb72efeafe0242a5000d126",
+      "provenance": {
+        "kind": "compiled_unchanged_public_source",
+        "source_path": "LOLE to Monetized Risk.tex",
+        "source_commit": "f9434df50d6cb15c6aa973377b252d684184e46c",
+        "source_git_blob_sha1": "8bc023cfeb8afad1528310c9293dc33499ebf287",
+        "compiler": "pdfTeX 3.141592653-2.6-1.40.26, TeX Live 2025/dev/Debian",
+        "source_modified": false,
+        "pages": 27,
+        "first_last_page_rendered": true,
+        "extracted_text_characters": 105326,
+        "scope": "Compilation and byte preservation only; no scientific, citation, or journal-readiness validation."
+      }
+    }
+  ],
+  "compilation_gaps": [],
+  "historical_rule": "Preservation is not endorsement or supersession. Private drafts retain their original privacy."
+}

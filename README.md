@@ -1,5 +1,12 @@
 # LOLE to Monetized Risk: A Unified Reliability Framework for MISO
 
+## Manuscripts and preservation · December 13, 2026
+
+[Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
+
+Compiled from the unchanged public TeX: [PDF](<LOLE to Monetized Risk.pdf>). [Compilation receipt](docs/compilation-2026-12-13.json). This is an archived rendering of the source, with no new scientific or journal-readiness claim.
+
+
 **Authors:** Justin Candler & Uriel (Nous Enterprises LLC)  
 **Date:** August 2025  
 **Framework:** Unified Energy Valuation Framework (UEVF)
