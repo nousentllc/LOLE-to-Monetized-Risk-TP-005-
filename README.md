@@ -1,5 +1,33 @@
 # LOLE to Monetized Risk: A Unified Reliability Framework for MISO
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision 161d80992](https://github.com/nousentllc/LOLE-to-Monetized-Risk-TP-005-/tree/161d8099264d8bcc4a2eb0a118a9472631b6193d)
+
+### Manuscript and publication
+
+[LOLE to Monetized Risk · TP-005](LOLE%20to%20Monetized%20Risk.pdf) · [TeX](LOLE%20to%20Monetized%20Risk.tex). The [build receipt](docs/compilation-2026-12-13.json) documents the archived rendering.
+
+### Findings and implications
+
+Expected unserved energy adds the size of shortages to a frequency-based planning assessment. Applying a value per lost MWh puts the exposure in dollars.
+
+### Verification and Lean coverage
+
+The derivations and examples connect planning margins, network limits and flexibility. This repository contains no Lean proof files.
+
+### Negative results and counterexamples
+
+Equal loss-of-load frequencies can mask different shortage depths and durations.
+
+### Open questions
+
+Which resource or transmission choice changes first as the value of lost load varies?
+
+### Versions and reproduction
+
+Check the appendix units before comparing avoided outage dollars with the incremental cost of capacity. [Source inventory](docs/ARTIFACT_CATALOG.md)
+
 ## Manuscripts and preservation · December 13, 2026
 
 [Manuscript and PDF catalog](docs/ARTIFACT_CATALOG.md) · [File identities and compilation gaps](docs/artifact-manifest-2026-12-13.json).
@@ -24,14 +52,9 @@ As the grid transitions toward high-renewable penetration and faces increasing e
 3.  **Enhance Flexibility:** Specific protocols for integrating storage, hybrids, and Demand Response (DR) into MISO’s seasonal construct.
 4.  **Queue Reform:** Introduce an "Accelerated Resource Adequacy Queue" (ARQ) to fast-track projects with high reliability value.
 
-## 📂 Repository Contents
+## Report files
 
-* **`LOLE_to_Monetized_Risk.pdf`**: The primary whitepaper detailing the policy framework, economic justifications, and implementation roadmap.
-* **`UEVF_Metrics_Crosswalk`**: (Planned) Data schema mapping traditional MISO BPM standards to UEVF economic metrics.
-* **`Appendices/`**:
-    * *Appendix A:* Metric Derivations and Formulas (ASCDE, LMRV).
-    * *Appendix B:* Compliance Overlays for MISO Business Practice Manuals (BPM-011, BPM-020).
-    * *Appendix C:* Analytical details for Queue prioritization.
+[White paper and appendices](LOLE%20to%20Monetized%20Risk.pdf) · [Editable source](LOLE%20to%20Monetized%20Risk.tex)
 
 ## 🛠️ Core Methodologies
 
